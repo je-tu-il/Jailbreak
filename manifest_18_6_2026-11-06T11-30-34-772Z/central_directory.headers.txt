@@ -1,0 +1,22 @@
+HTTP/1.1 206 Partial Content
+Content-Type: binary/octet-stream
+Content-Length: 14895
+Server: AmazonS3
+Date: Fri, 06 Nov 2026 11:30:36 GMT
+Last-Modified: Fri, 25 Jul 2025 22:52:05 GMT
+ETag: "62aa3b60d12006c7a9436feda1b812d4-1094"
+x-amz-server-side-encryption: AES256
+x-amz-meta-digest-sh1: 7988a24c7cf2728d23ee614a809985de51a8c763
+x-amz-meta-digest-sha256: 6296aea1eda06c7f5b0a511f326d0a28bf87d5fd0687f1763c40cd073335994d
+x-amz-version-id: VNwtjIFVh6fdLGFBtrwA4XsPC1qb0iYJ
+Accept-Ranges: bytes
+Content-Range: bytes 9176525051-9176539945/9176540044
+X-Cache: Miss from cloudfront, miss, miss, none, hit-fresh, miss, none
+Via: 1.1 97eaba44803576cf9f5d9993fc05ccee.cloudfront.net (CloudFront), https/1.1 nlhfd1-vp-vst-007.ts.apple.com (acdn/26.17695), https/1.1 nlhfd1-vp-vfe-004.ts.apple.com (acdn/26.17695), http/1.1 nlhfd1-vp-vfe-004.ts.apple.com (acdn/26.17695), http/1.1 uklon6-edge-lx-011.ts.apple.com (acdn/26.17695), https/1.1 uklon6-edge-bx-031.ts.apple.com (acdn/26.17695), http/1.1 uklon6-edge-bx-031.ts.apple.com (acdn/26.17695)
+X-Amz-Cf-Pop: AMS1-P1
+X-Amz-Cf-Id: nTAwHz6AclP_mbxSnp7h_ejcZKa9jLW8TlJTXjhNZc998G2guYcSwg==
+Cache-Control: max-age=604800, public
+Age: 2
+CDNUUID: cce98eb0-d7fc-4ace-a0d2-ec6b6f776236-2861400716
+Connection: keep-alive
+

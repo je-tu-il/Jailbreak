@@ -1,0 +1,36 @@
+{
+  "url": "https://updates.cdn-apple.com/2025SummerFCS/fullrestores/082-99901/06D1A8BD-92D3-4AB1-93C3-9C084B713E7F/iPhone13%2C2%2CiPhone13%2C3_18.6_22G86_Restore.ipsw",
+  "totalBytes": 9176540044,
+  "ranges": [
+    {
+      "start": 9176408972,
+      "length": 131072,
+      "label": "tail"
+    },
+    {
+      "start": 9176525051,
+      "length": 14895,
+      "label": "central_directory"
+    },
+    {
+      "start": 8951676731,
+      "length": 30,
+      "label": "manifest_local_header"
+    },
+    {
+      "start": 8951676800,
+      "length": 66125,
+      "label": "manifest_compressed"
+    }
+  ],
+  "downloadedBytes": 212122,
+  "manifest": {
+    "name": "BuildManifest.plist",
+    "compressed": 66125,
+    "uncompressed": 995588,
+    "local": 8951676731,
+    "method": 8,
+    "flags": 0
+  },
+  "scope": "Partial ZIP ranges; not full IPSW authentication; CRC/signatures not verified"
+}

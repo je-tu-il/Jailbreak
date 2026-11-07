@@ -1,0 +1,18 @@
+[
+  {
+    "Path": "E:\\Reste\\PROJET_PERSO\\Jailbreak\\extracted_27_0\\CoreGraphics",
+    "Bytes": 9949872,
+    "UUID": "CF583D9C-9E49-3959-8C09-1E7141C57781",
+    "SHA256": "F913D22FEB4429853DF87D1D601129E3870D3659B01ACF2B19C536530604B254",
+    "Method": "Read-only thin little-endian Mach-O LC_UUID",
+    "CollectedAtUtc": "2026-11-06T11:00:27.5548812Z"
+  },
+  {
+    "Path": "E:\\Reste\\PROJET_PERSO\\Jailbreak\\extracted_27_2\\CoreGraphics",
+    "Bytes": 9971120,
+    "UUID": "314A6344-864D-33EB-8A8C-F8279D3014C8",
+    "SHA256": "F6B5CCF33D9A17137788AC680B69567ACED5485FC11E7E8B923D1BE3CAED098E",
+    "Method": "Read-only thin little-endian Mach-O LC_UUID",
+    "CollectedAtUtc": "2026-11-06T11:00:27.6001740Z"
+  }
+]

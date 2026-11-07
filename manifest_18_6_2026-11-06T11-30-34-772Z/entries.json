@@ -1,0 +1,1258 @@
+[
+  {
+    "name": "043-18510-100.dmg.aea",
+    "compressed": 6979321856,
+    "uncompressed": 6979321856,
+    "local": 0,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "043-18958-100.dmg",
+    "compressed": 8213512,
+    "uncompressed": 16777216,
+    "local": 6979321927,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "043-18969-100.dmg.aea",
+    "compressed": 1677721600,
+    "uncompressed": 1677721600,
+    "local": 6987535506,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "043-19142-100.dmg",
+    "compressed": 142295266,
+    "uncompressed": 176160795,
+    "local": 8665257177,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "043-19520-100.dmg",
+    "compressed": 144124154,
+    "uncompressed": 178257947,
+    "local": 8807552510,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "BuildManifest.plist",
+    "compressed": 66125,
+    "uncompressed": 995588,
+    "local": 8951676731,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/",
+    "compressed": 0,
+    "uncompressed": 0,
+    "local": 8951742925,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/043-18510-100.dmg.aea.mtree",
+    "compressed": 31354147,
+    "uncompressed": 31801540,
+    "local": 8951742984,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/043-18510-100.dmg.aea.root_hash",
+    "compressed": 140,
+    "uncompressed": 229,
+    "local": 8983097217,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/043-18510-100.dmg.aea.trustcache",
+    "compressed": 70307,
+    "uncompressed": 77569,
+    "local": 8983097447,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/043-18958-100.dmg.root_hash",
+    "compressed": 68,
+    "uncompressed": 229,
+    "local": 8983167845,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/043-18958-100.dmg.trustcache",
+    "compressed": 748,
+    "uncompressed": 767,
+    "local": 8983167999,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/043-18969-100.dmg.aea.root_hash",
+    "compressed": 69,
+    "uncompressed": 229,
+    "local": 8983168834,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/043-18969-100.dmg.aea.trustcache",
+    "compressed": 2158,
+    "uncompressed": 2327,
+    "local": 8983168993,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/043-19142-100.dmg.trustcache",
+    "compressed": 7248,
+    "uncompressed": 7483,
+    "local": 8983171242,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/043-19520-100.dmg.trustcache",
+    "compressed": 7377,
+    "uncompressed": 7615,
+    "local": 8983178577,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/AOP/",
+    "compressed": 0,
+    "uncompressed": 0,
+    "local": 8983186041,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/AOP/aopfw-iphone13aop.RELEASE.im4p",
+    "compressed": 760999,
+    "uncompressed": 2420761,
+    "local": 8983186104,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/D53G_AudioCodecFirmware.im4p",
+    "compressed": 122955,
+    "uncompressed": 642095,
+    "local": 8983947196,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/D53G_HapticAssets.im4p",
+    "compressed": 588,
+    "uncompressed": 930,
+    "local": 8984070238,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/D53G_LeapHapticsFirmware.im4p",
+    "compressed": 28979,
+    "uncompressed": 169684,
+    "local": 8984070907,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/D53P_AudioCodecFirmware.im4p",
+    "compressed": 122939,
+    "uncompressed": 642095,
+    "local": 8984099974,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/D53P_HapticAssets.im4p",
+    "compressed": 588,
+    "uncompressed": 930,
+    "local": 8984223000,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/D53P_LeapHapticsFirmware.im4p",
+    "compressed": 28979,
+    "uncompressed": 169684,
+    "local": 8984223669,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/D53g_Multitouch.im4p",
+    "compressed": 351629,
+    "uncompressed": 654089,
+    "local": 8984252736,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/D53p_Multitouch.im4p",
+    "compressed": 351629,
+    "uncompressed": 654089,
+    "local": 8984604444,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Mav20-5.70.01.Release.bbfw",
+    "compressed": 78897727,
+    "uncompressed": 79159840,
+    "local": 8984956152,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Mav20-5.70.01.Release.plist",
+    "compressed": 1756,
+    "uncompressed": 3083,
+    "local": 9063853964,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Rose/",
+    "compressed": 0,
+    "uncompressed": 0,
+    "local": 9063855806,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Rose/r1p1/",
+    "compressed": 0,
+    "uncompressed": 0,
+    "local": 9063855870,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Rose/r1p1/ftab.bin",
+    "compressed": 394153,
+    "uncompressed": 680131,
+    "local": 9063855939,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/SE/",
+    "compressed": 0,
+    "uncompressed": 0,
+    "local": 9064250169,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/SE/Stockholm7.RELEASE.sefw",
+    "compressed": 15468269,
+    "uncompressed": 15477379,
+    "local": 9064250231,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/SE/Stockholm7.RELEASE.sefw.plist",
+    "compressed": 163,
+    "uncompressed": 205,
+    "local": 9079718585,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/",
+    "compressed": 0,
+    "uncompressed": 0,
+    "local": 9079718839,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.B0-Dev.fw",
+    "compressed": 1671,
+    "uncompressed": 1666,
+    "local": 9079718905,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.B0-Dev.fw.plist",
+    "compressed": 240,
+    "uncompressed": 323,
+    "local": 9079720658,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.B0-Dev.vt.fw",
+    "compressed": 2,
+    "uncompressed": 0,
+    "local": 9079720986,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.B0-Dev.vt.fw.plist",
+    "compressed": 243,
+    "uncompressed": 319,
+    "local": 9079721073,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.B0-Prod.fw",
+    "compressed": 1671,
+    "uncompressed": 1666,
+    "local": 9079721407,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.B0-Prod.fw.plist",
+    "compressed": 241,
+    "uncompressed": 324,
+    "local": 9079723161,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.B0-Prod.vt.fw",
+    "compressed": 2,
+    "uncompressed": 0,
+    "local": 9079723491,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.B0-Prod.vt.fw.plist",
+    "compressed": 245,
+    "uncompressed": 326,
+    "local": 9079723579,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.B2-Dev.fw",
+    "compressed": 1335,
+    "uncompressed": 1330,
+    "local": 9079723916,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.B2-Dev.fw.plist",
+    "compressed": 243,
+    "uncompressed": 323,
+    "local": 9079725333,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.B2-Dev.vt.fw",
+    "compressed": 2,
+    "uncompressed": 0,
+    "local": 9079725664,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.B2-Dev.vt.fw.plist",
+    "compressed": 245,
+    "uncompressed": 325,
+    "local": 9079725751,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.B2-Prod.fw",
+    "compressed": 1335,
+    "uncompressed": 1330,
+    "local": 9079726087,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.B2-Prod.fw.plist",
+    "compressed": 241,
+    "uncompressed": 324,
+    "local": 9079727505,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.B2-Prod.vt.fw",
+    "compressed": 2,
+    "uncompressed": 0,
+    "local": 9079727835,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.B2-Prod.vt.fw.plist",
+    "compressed": 245,
+    "uncompressed": 326,
+    "local": 9079727923,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.BA-Dev.fw",
+    "compressed": 119,
+    "uncompressed": 114,
+    "local": 9079728260,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.BA-Dev.fw.plist",
+    "compressed": 242,
+    "uncompressed": 323,
+    "local": 9079728461,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.BA-Prod.fw",
+    "compressed": 119,
+    "uncompressed": 114,
+    "local": 9079728791,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.BA-Prod.fw.plist",
+    "compressed": 241,
+    "uncompressed": 324,
+    "local": 9079728993,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.BE-Dev.fw",
+    "compressed": 519,
+    "uncompressed": 514,
+    "local": 9079729323,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.BE-Dev.fw.plist",
+    "compressed": 241,
+    "uncompressed": 323,
+    "local": 9079729924,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.BE-Prod.fw",
+    "compressed": 519,
+    "uncompressed": 514,
+    "local": 9079730253,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.BE-Prod.fw.plist",
+    "compressed": 241,
+    "uncompressed": 324,
+    "local": 9079730855,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.BF-Dev.fw",
+    "compressed": 1735,
+    "uncompressed": 1730,
+    "local": 9079731185,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.BF-Dev.fw.plist",
+    "compressed": 242,
+    "uncompressed": 323,
+    "local": 9079733002,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.BF-Prod.fw",
+    "compressed": 1735,
+    "uncompressed": 1730,
+    "local": 9079733332,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Savage/Savage.BF-Prod.fw.plist",
+    "compressed": 240,
+    "uncompressed": 324,
+    "local": 9079735150,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/SmartIOFirmware_ASCv4.im4p",
+    "compressed": 69623,
+    "uncompressed": 1152821,
+    "local": 9079735479,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Veridian/",
+    "compressed": 0,
+    "uncompressed": 0,
+    "local": 9079805187,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Veridian/X1653/",
+    "compressed": 0,
+    "uncompressed": 0,
+    "local": 9079805255,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Veridian/X1653/DigestMap.der",
+    "compressed": 677,
+    "uncompressed": 672,
+    "local": 9079805329,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Veridian/X1653/DigestMap.der.plist",
+    "compressed": 229,
+    "uncompressed": 317,
+    "local": 9079806093,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Veridian/X1653/FirmwareMap.plist",
+    "compressed": 130171,
+    "uncompressed": 274715,
+    "local": 9079806415,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Veridian/X1653/FirmwareMap.plist.plist",
+    "compressed": 235,
+    "uncompressed": 319,
+    "local": 9079936677,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/WirelessPower/",
+    "compressed": 0,
+    "uncompressed": 0,
+    "local": 9079937009,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/WirelessPower/WirelessPower.iphone13.im4p",
+    "compressed": 109772,
+    "uncompressed": 157283,
+    "local": 9079937082,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Yonkers/",
+    "compressed": 0,
+    "uncompressed": 0,
+    "local": 9080046954,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Yonkers/Yonkers.1A01_2A01_2201_3201_Dev.fw",
+    "compressed": 717,
+    "uncompressed": 712,
+    "local": 9080047021,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Yonkers/Yonkers.1A01_2A01_2201_3201_Dev.fw.plist",
+    "compressed": 313,
+    "uncompressed": 1054,
+    "local": 9080047839,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Yonkers/Yonkers.1A01_2A01_2201_3201_Prod.fw",
+    "compressed": 717,
+    "uncompressed": 712,
+    "local": 9080048259,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Yonkers/Yonkers.1A01_2A01_2201_3201_Prod.fw.plist",
+    "compressed": 314,
+    "uncompressed": 1050,
+    "local": 9080049078,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Yonkers/Yonkers.EA01_F201_Dev.fw",
+    "compressed": 717,
+    "uncompressed": 712,
+    "local": 9080049500,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Yonkers/Yonkers.EA01_F201_Dev.fw.plist",
+    "compressed": 294,
+    "uncompressed": 622,
+    "local": 9080050308,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Yonkers/Yonkers.EA01_F201_Prod.fw",
+    "compressed": 717,
+    "uncompressed": 712,
+    "local": 9080050699,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/Yonkers/Yonkers.EA01_F201_Prod.fw.plist",
+    "compressed": 293,
+    "uncompressed": 620,
+    "local": 9080051508,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/agx/",
+    "compressed": 0,
+    "uncompressed": 0,
+    "local": 9080051899,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/agx/armfw_g13p.im4p",
+    "compressed": 469348,
+    "uncompressed": 3580553,
+    "local": 9080051962,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/",
+    "compressed": 0,
+    "uncompressed": 0,
+    "local": 9080521388,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/DeviceTree.d53gap.im4p",
+    "compressed": 49770,
+    "uncompressed": 49754,
+    "local": 9080521457,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/DeviceTree.d53pap.im4p",
+    "compressed": 49808,
+    "uncompressed": 49795,
+    "local": 9080571318,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/LLB.d53g.RELEASE.im4p",
+    "compressed": 940282,
+    "uncompressed": 942418,
+    "local": 9080621217,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/LLB.d53g.RELEASE.im4p.plist",
+    "compressed": 250,
+    "uncompressed": 331,
+    "local": 9081561589,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/LLB.d53g.RESEARCH_RELEASE.im4p",
+    "compressed": 947240,
+    "uncompressed": 949481,
+    "local": 9081561935,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/LLB.d53g.RESEARCH_RELEASE.im4p.plist",
+    "compressed": 248,
+    "uncompressed": 331,
+    "local": 9082509274,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/LLB.d53p.RELEASE.im4p",
+    "compressed": 939472,
+    "uncompressed": 941651,
+    "local": 9082509627,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/LLB.d53p.RELEASE.im4p.plist",
+    "compressed": 249,
+    "uncompressed": 331,
+    "local": 9083449189,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/applelogo@2532~iphone.im4p",
+    "compressed": 13980,
+    "uncompressed": 19195,
+    "local": 9083449534,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/batterycharging0@2532~iphone.im4p",
+    "compressed": 12795,
+    "uncompressed": 20009,
+    "local": 9083463609,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/batterycharging1@2532~iphone.im4p",
+    "compressed": 70620,
+    "uncompressed": 89177,
+    "local": 9083476506,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/batteryfull@2532~iphone.im4p",
+    "compressed": 35229,
+    "uncompressed": 182521,
+    "local": 9083547228,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/batterylow0@2532~iphone.im4p",
+    "compressed": 20529,
+    "uncompressed": 97382,
+    "local": 9083582554,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/batterylow1@2532~iphone.im4p",
+    "compressed": 3880,
+    "uncompressed": 4436,
+    "local": 9083603180,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/glyphplugin@2532~iphone-lightning.im4p",
+    "compressed": 16777,
+    "uncompressed": 21848,
+    "local": 9083607157,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/iBoot.d53g.RELEASE.im4p",
+    "compressed": 940282,
+    "uncompressed": 942418,
+    "local": 9083624041,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/iBoot.d53g.RELEASE.im4p.plist",
+    "compressed": 247,
+    "uncompressed": 331,
+    "local": 9084564415,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/iBoot.d53g.RESEARCH_RELEASE.im4p",
+    "compressed": 947240,
+    "uncompressed": 949481,
+    "local": 9084564760,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/iBoot.d53g.RESEARCH_RELEASE.im4p.plist",
+    "compressed": 250,
+    "uncompressed": 331,
+    "local": 9085512101,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/iBoot.d53p.RELEASE.im4p",
+    "compressed": 939472,
+    "uncompressed": 941651,
+    "local": 9085512458,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/iBoot.d53p.RELEASE.im4p.plist",
+    "compressed": 247,
+    "uncompressed": 331,
+    "local": 9086452022,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/iBootData.d53g.RELEASE.im4p",
+    "compressed": 6964,
+    "uncompressed": 6959,
+    "local": 9086452367,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/iBootData.d53g.RELEASE.im4p.plist",
+    "compressed": 246,
+    "uncompressed": 331,
+    "local": 9086459427,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/iBootData.d53g.RESEARCH_RELEASE.im4p",
+    "compressed": 6964,
+    "uncompressed": 6959,
+    "local": 9086459775,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/iBootData.d53g.RESEARCH_RELEASE.im4p.plist",
+    "compressed": 246,
+    "uncompressed": 331,
+    "local": 9086466844,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/iBootData.d53p.RELEASE.im4p",
+    "compressed": 6964,
+    "uncompressed": 6959,
+    "local": 9086467201,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/iBootData.d53p.RELEASE.im4p.plist",
+    "compressed": 246,
+    "uncompressed": 331,
+    "local": 9086474261,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/liquiddetect@2532~iphone-lightning.im4p",
+    "compressed": 167661,
+    "uncompressed": 1011225,
+    "local": 9086474609,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/lowpowerfindmymode@2532~iphone-lightning.im4p",
+    "compressed": 98454,
+    "uncompressed": 133852,
+    "local": 9086642378,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/lowpowerfindmymode@2532~iphone-lightning.im4p.plist",
+    "compressed": 250,
+    "uncompressed": 331,
+    "local": 9086740946,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/lowpowermode@2532~iphone-lightning.im4p",
+    "compressed": 132634,
+    "uncompressed": 161861,
+    "local": 9086741316,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/recoverymode@2532~iphone-lightning.im4p",
+    "compressed": 77365,
+    "uncompressed": 777821,
+    "local": 9086874058,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/researchlogo@2532~iphone.im4p",
+    "compressed": 26609,
+    "uncompressed": 60809,
+    "local": 9086951531,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/sep-firmware.d53g.RELEASE.im4p",
+    "compressed": 6999538,
+    "uncompressed": 6998296,
+    "local": 9086978238,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/sep-firmware.d53g.RELEASE.im4p.plist",
+    "compressed": 851,
+    "uncompressed": 1236,
+    "local": 9093977875,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/sep-firmware.d53p.RELEASE.im4p",
+    "compressed": 6999541,
+    "uncompressed": 6998296,
+    "local": 9093978831,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/all_flash/sep-firmware.d53p.RELEASE.im4p.plist",
+    "compressed": 851,
+    "uncompressed": 1236,
+    "local": 9100978471,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/ane/",
+    "compressed": 0,
+    "uncompressed": 0,
+    "local": 9100979427,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/ane/h13_ane_fw_styx_d5x.im4p",
+    "compressed": 358966,
+    "uncompressed": 5079065,
+    "local": 9100979490,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/ansf.t8101.release.im4p",
+    "compressed": 951810,
+    "uncompressed": 953225,
+    "local": 9101338543,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/ave/",
+    "compressed": 0,
+    "uncompressed": 0,
+    "local": 9102290435,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/ave/AppleAVE2FW_H13.im4p",
+    "compressed": 510706,
+    "uncompressed": 1495473,
+    "local": 9102290498,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/dcp/",
+    "compressed": 0,
+    "uncompressed": 0,
+    "local": 9102801287,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/dcp/iphone13dcp.im4p",
+    "compressed": 1738378,
+    "uncompressed": 1739768,
+    "local": 9102801350,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/dcp/iphone13dcp_restore.im4p",
+    "compressed": 1739296,
+    "uncompressed": 1740487,
+    "local": 9104539807,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/dfu/",
+    "compressed": 0,
+    "uncompressed": 0,
+    "local": 9106279190,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/dfu/iBEC.d53g.RELEASE.im4p",
+    "compressed": 940282,
+    "uncompressed": 942418,
+    "local": 9106279253,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/dfu/iBEC.d53g.RELEASE.im4p.plist",
+    "compressed": 244,
+    "uncompressed": 331,
+    "local": 9107219620,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/dfu/iBEC.d53g.RESEARCH_RELEASE.im4p",
+    "compressed": 947240,
+    "uncompressed": 949481,
+    "local": 9107219955,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/dfu/iBEC.d53g.RESEARCH_RELEASE.im4p.plist",
+    "compressed": 248,
+    "uncompressed": 331,
+    "local": 9108167289,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/dfu/iBEC.d53p.RELEASE.im4p",
+    "compressed": 939472,
+    "uncompressed": 941651,
+    "local": 9108167637,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/dfu/iBEC.d53p.RELEASE.im4p.plist",
+    "compressed": 247,
+    "uncompressed": 331,
+    "local": 9109107194,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/dfu/iBSS.d53g.RELEASE.im4p",
+    "compressed": 940282,
+    "uncompressed": 942418,
+    "local": 9109107532,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/dfu/iBSS.d53g.RELEASE.im4p.plist",
+    "compressed": 249,
+    "uncompressed": 331,
+    "local": 9110047899,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/dfu/iBSS.d53g.RESEARCH_RELEASE.im4p",
+    "compressed": 947240,
+    "uncompressed": 949481,
+    "local": 9110048239,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/dfu/iBSS.d53g.RESEARCH_RELEASE.im4p.plist",
+    "compressed": 246,
+    "uncompressed": 331,
+    "local": 9110995573,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/dfu/iBSS.d53p.RELEASE.im4p",
+    "compressed": 939472,
+    "uncompressed": 941651,
+    "local": 9110995919,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/dfu/iBSS.d53p.RELEASE.im4p.plist",
+    "compressed": 246,
+    "uncompressed": 331,
+    "local": 9111935476,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/isp_bni/",
+    "compressed": 0,
+    "uncompressed": 0,
+    "local": 9111935813,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/isp_bni/adc-pallas-d5x.im4p",
+    "compressed": 8065050,
+    "uncompressed": 20774939,
+    "local": 9111935880,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/isp_bni/adc-pallas-d5xg.im4p",
+    "compressed": 8067496,
+    "uncompressed": 20791323,
+    "local": 9120001016,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/pmp/",
+    "compressed": 0,
+    "uncompressed": 0,
+    "local": 9128068599,
+    "method": 0,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/pmp/t8101pmp.im4p",
+    "compressed": 111440,
+    "uncompressed": 426009,
+    "local": 9128068662,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/rans.t8101.release.im4p",
+    "compressed": 951825,
+    "uncompressed": 953240,
+    "local": 9128180178,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/vinyl_06.plist",
+    "compressed": 591,
+    "uncompressed": 1059,
+    "local": 9129132085,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/vinyl_06.vnlfw",
+    "compressed": 5084997,
+    "uncompressed": 5092430,
+    "local": 9129132749,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/vinyl_06n.plist",
+    "compressed": 591,
+    "uncompressed": 1059,
+    "local": 9134217819,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Firmware/vinyl_06n.vnlfw",
+    "compressed": 5084961,
+    "uncompressed": 5092431,
+    "local": 9134218484,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "Restore.plist",
+    "compressed": 463,
+    "uncompressed": 1424,
+    "local": 9139303519,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "RestoreVersion.plist",
+    "compressed": 219,
+    "uncompressed": 358,
+    "local": 9139304045,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "SystemVersion.plist",
+    "compressed": 277,
+    "uncompressed": 489,
+    "local": 9139304334,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "kernelcache.release.iphone13",
+    "compressed": 18610111,
+    "uncompressed": 18620097,
+    "local": 9139304680,
+    "method": 8,
+    "flags": 0
+  },
+  {
+    "name": "kernelcache.research.iphone13",
+    "compressed": 18610103,
+    "uncompressed": 18620120,
+    "local": 9157914869,
+    "method": 8,
+    "flags": 0
+  }
+]

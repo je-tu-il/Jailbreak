@@ -1,0 +1,140 @@
+[
+  {
+    "DeviceClass": "d53gap",
+    "Variant": "Customer Erase Install (IPSW)",
+    "RestoreBehavior": "Erase",
+    "Components": [
+      {
+        "Name": "OS",
+        "Path": "043-18510-100.dmg.aea"
+      },
+      {
+        "Name": "Cryptex1,SystemOS",
+        "Path": "043-18969-100.dmg.aea"
+      },
+      {
+        "Name": "KernelCache",
+        "Path": "kernelcache.release.iphone13"
+      },
+      {
+        "Name": "RestoreRamDisk",
+        "Path": "043-19142-100.dmg"
+      }
+    ]
+  },
+  {
+    "DeviceClass": "d53pap",
+    "Variant": "Customer Erase Install (IPSW)",
+    "RestoreBehavior": "Erase",
+    "Components": [
+      {
+        "Name": "OS",
+        "Path": "043-18510-100.dmg.aea"
+      },
+      {
+        "Name": "Cryptex1,SystemOS",
+        "Path": "043-18969-100.dmg.aea"
+      },
+      {
+        "Name": "KernelCache",
+        "Path": "kernelcache.release.iphone13"
+      },
+      {
+        "Name": "RestoreRamDisk",
+        "Path": "043-19142-100.dmg"
+      }
+    ]
+  },
+  {
+    "DeviceClass": "d53gap",
+    "Variant": "Customer Upgrade Install (IPSW)",
+    "RestoreBehavior": "Update",
+    "Components": [
+      {
+        "Name": "OS",
+        "Path": "043-18510-100.dmg.aea"
+      },
+      {
+        "Name": "Cryptex1,SystemOS",
+        "Path": "043-18969-100.dmg.aea"
+      },
+      {
+        "Name": "KernelCache",
+        "Path": "kernelcache.release.iphone13"
+      },
+      {
+        "Name": "RestoreRamDisk",
+        "Path": "043-19520-100.dmg"
+      }
+    ]
+  },
+  {
+    "DeviceClass": "d53pap",
+    "Variant": "Customer Upgrade Install (IPSW)",
+    "RestoreBehavior": "Update",
+    "Components": [
+      {
+        "Name": "OS",
+        "Path": "043-18510-100.dmg.aea"
+      },
+      {
+        "Name": "Cryptex1,SystemOS",
+        "Path": "043-18969-100.dmg.aea"
+      },
+      {
+        "Name": "KernelCache",
+        "Path": "kernelcache.release.iphone13"
+      },
+      {
+        "Name": "RestoreRamDisk",
+        "Path": "043-19520-100.dmg"
+      }
+    ]
+  },
+  {
+    "DeviceClass": "d53gap",
+    "Variant": "Research Customer Erase Install (IPSW)",
+    "RestoreBehavior": null,
+    "Components": [
+      {
+        "Name": "OS",
+        "Path": "043-18510-100.dmg.aea"
+      },
+      {
+        "Name": "Cryptex1,SystemOS",
+        "Path": "043-18969-100.dmg.aea"
+      },
+      {
+        "Name": "KernelCache",
+        "Path": "kernelcache.research.iphone13"
+      },
+      {
+        "Name": "RestoreRamDisk",
+        "Path": "043-19142-100.dmg"
+      }
+    ]
+  },
+  {
+    "DeviceClass": "d53gap",
+    "Variant": "Research Customer Upgrade Install (IPSW)",
+    "RestoreBehavior": null,
+    "Components": [
+      {
+        "Name": "OS",
+        "Path": "043-18510-100.dmg.aea"
+      },
+      {
+        "Name": "Cryptex1,SystemOS",
+        "Path": "043-18969-100.dmg.aea"
+      },
+      {
+        "Name": "KernelCache",
+        "Path": "kernelcache.research.iphone13"
+      },
+      {
+        "Name": "RestoreRamDisk",
+        "Path": "043-19520-100.dmg"
+      }
+    ]
+  }
+]

@@ -1,0 +1,203 @@
+# FEUILLE DE ROUTE TECHNIQUE — PROJET JAILBREAK
+
+## 1. Vision du projet
+
+Je souhaite conduire ce projet comme une véritable recherche de sécurité iOS : reproductible, documentée, avec une séparation stricte entre faits observés, hypothèses et résultats validés.
+
+La finalité est de déterminer s'il existe une possibilité de jailbreak sur mes propres appareils, en priorité l'iPhone 12 A14 sous iOS 18.6.
+
+Le point de départ est une étude du jailbreak Calif/Hexacon et un patch diffing entre iOS 27.0 et iOS 27.2.
+
+L'hypothèse initiale est que certaines vulnérabilités corrigées dans les versions récentes pourraient également concerner d'anciennes branches d'iOS.
+
+Mais cette hypothèse doit être démontrée : le numéro de version seul ne permet pas de déterminer si un défaut existe dans une branche plus ancienne.
+
+## 2. Évaluation de l'avancement
+
+### Phase A — Collecte des données
+
+**État : largement effectuée sur iOS 27.**
+
+Deux IPSW ont été téléchargés, les dossiers d'extraction sont présents et les fichiers BuildManifest ont été vérifiés.
+
+Il reste à améliorer la traçabilité cryptographique des artefacts.
+
+### Phase B — Comparaison binaire
+
+**État : partiellement effectuée.**
+
+Le format et l'architecture de CoreGraphics ont été identifiés.
+
+La comparaison des tables de symboles est terminée.
+
+Six familles de changements mentionnées dans le rapport original ont été reproduites.
+
+Cela constitue un résultat technique réel, mais uniquement au niveau des métadonnées et des symboles.
+
+### Phase C — Correspondance avec les correctifs
+
+**État : à approfondir.**
+
+Plusieurs CVE pertinentes ont été identifiées par la recherche documentaire.
+
+Le lien exact entre les modifications CoreGraphics et les CVE reste inconnu.
+
+Il faut éviter de fusionner des correctifs indépendants sous une seule explication.
+
+### Phase D — Compatibilité avec les appareils possédés
+
+**État : insuffisamment étudiée.**
+
+La recherche s'est principalement concentrée sur iOS 27 pour `iPhone14,2`.
+
+La priorité opérationnelle du projet est pourtant l'iPhone 12, `iPhone13,2`, sous iOS 18.6.
+
+C'est ici que les efforts doivent maintenant se concentrer.
+
+## 3. Direction prioritaire : iPhone 12 sous iOS 18.6
+
+L'iPhone 12 est le meilleur appareil de laboratoire disponible dans le cadre de ce projet, puisqu'il ne s'agit pas du téléphone personnel principal.
+
+Cependant, cela ne signifie pas qu'un jailbreak est réalisable sur son firmware.
+
+### Étape 1 — Établir la matrice des solutions publiques
+
+Faire un inventaire à jour des projets de jailbreak publiés et de leurs compatibilités réellement documentées.
+
+Pour chaque projet, recueillir :
+
+- Dépôt officiel et mainteneur.
+- Versions iOS prises en charge.
+- Familles de puces compatibles.
+- Limitations connues.
+- Date et version de la dernière publication.
+- Nature du jailbreak : tethered, semi-untethered ou untethered.
+- Confirmation ou absence de support pour A14 / 18.6.
+
+**Critère de réussite :** obtenir un verdict de compatibilité fondé sur les publications officielles, et non sur des sites promotionnels.
+
+### Étape 2 — Reconstituer l'historique des correctifs
+
+Construire une chronologie de sécurité couvrant :
+
+- iOS 18.6 et les versions suivantes de la branche 18.
+- iOS 26.6 et les versions suivantes de la branche 26.
+- iOS 27.0, 27.0.1 et 27.2.
+
+Pour chaque CVE pertinente, relever le composant, les versions affectées documentées, les appareils concernés et la version du correctif.
+
+**Critère de réussite :** identifier les vulnérabilités dont l'applicabilité est effectivement documentée pour iOS 18.6.
+
+### Étape 3 — Étudier les composants d'iOS 18.6
+
+Si la documentation ne suffit pas, établir un inventaire statique des composants présents dans le firmware officiel de l'iPhone 12.
+
+L'objectif sera de comparer la présence et les versions des bibliothèques de traitement PDF, des composants d'isolation et des autres éléments mentionnés dans les bulletins Apple.
+
+Ces travaux doivent être non destructifs et réalisés hors de l'appareil.
+
+**Critère de réussite :** disposer d'une cartographie technique fiable des composants d'iOS 18.6.
+
+## 4. Direction secondaire : consolider les résultats iOS 27
+
+Les observations existantes sur CoreGraphics doivent être conservées.
+
+Travaux complémentaires pertinents :
+
+- Documenter les empreintes SHA-256 et les identifiants exacts.
+- Expliquer les UUID divergents du rapport.
+- Séparer les changements de symboles des changements de comportement.
+- Vérifier les attributions de CVE dans les bulletins Apple.
+- Examiner les autres composants uniquement lorsqu'une question documentaire précise justifie l'analyse.
+
+L'objectif n'est pas de considérer les 1 846 symboles ajoutés comme autant de correctifs ni de supposer que tous les changements proviennent de Calif.
+
+## 5. Direction spécifique : vérifier les affirmations Hexacon
+
+La démonstration publique doit être analysée comme une preuve limitée au modèle et au firmware montrés.
+
+Il faut notamment distinguer :
+
+- L'existence d'une démonstration de jailbreak.
+- La présence d'un accès root.
+- La survie au redémarrage.
+- La disponibilité publique d'un outil.
+- La compatibilité avec un autre appareil.
+- La capacité à conserver des modifications après une mise à jour.
+
+Ces propriétés ne sont pas équivalentes.
+
+En particulier, la démonstration d'un jailbreak untethered ne prouve pas nécessairement une modification du démarrage sécurisé.
+
+Les mécanismes exacts de persistance attribués à CoreTrust ou AppleImage4 doivent rester des hypothèses tant qu'ils ne sont pas documentés.
+
+## 6. Les cinq familles techniques à suivre
+
+Les rapports existants proposent cinq axes de recherche :
+
+1. Traitement PDF et frameworks graphiques.
+2. Sandbox, services système et communications interprocessus.
+3. Noyau XNU et pilotes IOKit.
+4. Protections mémoire et particularités matérielles des SoC.
+5. Signature des binaires, confiance et comportement au redémarrage.
+
+Ces axes servent à organiser la recherche documentaire et l'analyse statique.
+
+Aucune progression dans une catégorie ne doit être interprétée automatiquement comme la validation de toute une chaîne de jailbreak.
+
+## 7. Priorisation recommandée
+
+| Priorité | Travail | Résultat attendu |
+|---|---|---|
+| P0 | Compatibilité des jailbreaks publics sur A14 / 18.6 | Verdict documenté |
+| P0 | CVE et correctifs applicables à iOS 18.6 | Matrice de versions |
+| P1 | Inventaire statique du firmware iPhone 12 | Cartographie des composants |
+| P1 | Authentification et correction du rapport CoreGraphics | Rapport fiabilisé |
+| P2 | Analyse des autres composants iOS 27 | Validation documentaire |
+| P2 | Évaluation de l'iPhone 13 Pro / 26.6 | Rapport secondaire sans manipulation |
+
+## 8. Conditions de progression
+
+Avant de considérer qu'une piste est suffisamment solide, il faut pouvoir répondre à quatre questions :
+
+**La vulnérabilité est-elle réelle ?**
+
+Une source primaire ou une analyse reproductible doit établir son existence.
+
+**Affecte-t-elle la version étudiée ?**
+
+La portée doit être prouvée pour la branche iOS correspondante.
+
+**Concerne-t-elle le matériel ciblé ?**
+
+Les protections matérielles et les versions logicielles peuvent différer.
+
+**Existe-t-il une solution de jailbreak publique et compatible ?**
+
+Si oui, elle doit être identifiée à partir de sa documentation officielle. Si non, le résultat doit être indiqué comme non établi.
+
+## 9. Gestion des risques
+
+L'iPhone 13 Pro est un appareil personnel : aucune expérimentation risquée ne doit être proposée dessus.
+
+Pour l'iPhone 12, privilégier les analyses hors appareil et les outils publiquement documentés.
+
+Ne pas installer de profils inconnus, de certificats douteux, de faux jailbreaks ou de charges utiles non vérifiées.
+
+Ne pas interpréter une CVE exploitable pour exécuter du code comme la preuve qu'un jailbreak complet existe.
+
+Ne pas entreprendre de développement de chaîne d'exploitation, de contournement matériel ou de persistance furtive à partir de simples hypothèses.
+
+## 10. Définition du succès
+
+Le projet aura franchi une étape significative si nous obtenons :
+
+- Une matrice fiable des vulnérabilités affectant iOS 18.6.
+- Une analyse de compatibilité matérielle A14 documentée.
+- Une correspondance sourcée entre les correctifs et les changements observés.
+- Un verdict clair concernant les solutions de jailbreak publiques.
+- Un dossier technique permettant de reproduire les vérifications sans recommencer le travail.
+
+**Résultat possible :** aucune solution de jailbreak compatible n'est actuellement disponible. Ce serait une conclusion de recherche valide, et non un échec de méthode.
+
+La priorité est d'obtenir une réponse vérifiable avant d'engager toute manipulation d'appareil.

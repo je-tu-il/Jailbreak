@@ -1,0 +1,10 @@
+*.ipsw
+*.dmg
+extracted_*/
+kernel_*/
+kext_*/
+*.pem
+*.bin
+__pycache__/
+audit_*/
+.DS_Store

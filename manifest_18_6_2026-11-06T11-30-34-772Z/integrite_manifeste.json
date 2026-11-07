@@ -1,0 +1,7 @@
+{
+  "crc32Expected": 3084727026,
+  "crc32Computed": 3084727026,
+  "crc32Verified": true,
+  "sha256": "72409c16e9fed682d696be04c3facb3a18380e686607a9d8adedf27e428bd8d9",
+  "scope": "Manifest only; no complete IPSW or signature verification"
+}
